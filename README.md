@@ -1,6 +1,8 @@
-# forge-template
+# Python 101 — Practice Repo
 
-> **Fynes Forge** · Official repository template. Replace this line with a one-sentence description of what this repo does.
+> The companion repository for the [Python 101 course](https://fynesforge.dev/python_101/intro) by Fynes Forge.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/tomfynes)
 
 ---
 
@@ -14,67 +16,94 @@
 
 ---
 
-## Overview
-
-<!-- Replace this section with a clear description of the project.
-     Answer: what does it do, who is it for, and why does it exist? -->
-
-This is a Fynes Forge project built with **precision over cleverness**.
-
----
-
 ## Getting Started
 
-See [GETTING_STARTED.md](./docs/GETTING_STARTED.md) for full setup instructions.
-
-**Quick start:**
+### 1. Fork and Clone
 
 ```bash
-# Clone the repo
-git clone https://github.com/fynes-forge/<repo-name>.git
-cd <repo-name>
+git clone git@github.com:<your-username>/python-101.git
+cd python-101
+```
 
-# Install dependencies
-pip install -r requirements.txt   # Python
-# or
-npm install                        # Node / TypeScript
+### 2. Create a Virtual Environment
 
-# Run
-python src/main.py
+```bash
+# Standard venv
+python -m venv .venv
+source .venv/bin/activate      # macOS / Linux
+.venv\Scripts\activate         # Windows
+
+# Or with uv (Grade 8)
+uv sync
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
 # or
-npm start
+uv sync
+```
+
+### 4. Work Through the Grades
+
+Save your solutions in `exercises/grade-X/grade_X.py` as you go. Each file has the exercise questions as comments — write your answers directly below them.
+
+---
+
+## Repo Structure
+
+```
+python-101-repo/
+├── README.md
+├── CONTRIBUTING.md
+├── .gitignore
+├── requirements.txt
+├── pyproject.toml
+├── resources/
+│   └── employees.csv          ← sample data used across exercises
+├── exercises/
+│   ├── grade-1/grade_1.py
+│   ├── grade-2/grade_2.py
+│   ├── grade-3/grade_3.py
+│   ├── grade-4/grade_4.py
+│   ├── grade-5/grade_5.py
+│   ├── grade-6/grade_6.py
+│   ├── grade-7/grade_7.py
+│   ├── grade-8/grade_8.py
+│   └── grade-9/
+│       ├── grade_9_pandas.py
+│       └── grade_9_polars.py
+└── .github/
+    ├── workflows/ci.yml
+    ├── ISSUE_TEMPLATE/
+    └── PULL_REQUEST_TEMPLATE/
 ```
 
 ---
 
-## Documentation
+## Grades Overview
 
-| Document | Description |
-|---|---|
-| [GETTING_STARTED.md](./docs/GETTING_STARTED.md) | Installation, setup, and first run |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | How to contribute to this project |
-| [CHANGELOG.md](./CHANGELOG.md) | Version history and release notes |
-| [AGENTS.md](./AGENTS.md) | AI agent context and conventions |
+| Grade | Topic | Key Concepts |
+|-------|-------|-------------|
+| 1 | Introduction | Variables, data types, print, input |
+| 2 | Control Flow | Operators, if/elif/else, for, while |
+| 3 | Data Structures | Lists, tuples, dicts, sets |
+| 4 | Functions | def, parameters, return, scope, lambda |
+| 5 | Files & Modules | File I/O, CSV, imports, packages |
+| 6 | Error Handling | Exceptions, try/except, raise, debugging |
+| 7 | OOP | Classes, methods, inheritance, dunder methods |
+| 8 | Package Management | pip, venv, uv, requirements.txt, pyproject.toml |
+| 9 | Extras | Pandas, Polars |
 
 ---
 
-## Project Structure
+## Tips
 
-```
-<repo-name>/
-├── .github/
-│   ├── workflows/          ← CI/CD pipelines
-│   ├── ISSUE_TEMPLATE/     ← Bug reports, feature requests
-│   ├── PULL_REQUEST_TEMPLATE/
-│   └── copilot/            ← GitHub Copilot instructions
-├── docs/                   ← Documentation
-├── src/                    ← Source code
-├── tests/                  ← Test suite
-├── AGENTS.md               ← AI agent conventions
-├── CONTRIBUTING.md         ← Contribution guide
-├── CHANGELOG.md            ← Release history
-└── README.md               ← This file
-```
+- Each exercise file has questions as comments — write your answer directly below.
+- Run your file often: `python exercises/grade-1/grade_1.py`
+- If something goes wrong, read the traceback bottom to top — the last line tells you the error.
+- Commit your work as you go. Your fork becomes a portfolio of your progress.
 
 ---
 
@@ -82,8 +111,4 @@ npm start
 
 Contributions are welcome. Please read [CONTRIBUTING.md](./CONTRIBUTING.md) before opening a PR.
 
----
 
-## Licence
-
-MIT © [Fynes Forge](https://github.com/fynes-forge) — see [LICENSE](./LICENSE) for details.

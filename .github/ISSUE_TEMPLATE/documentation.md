@@ -1,21 +1,25 @@
 ---
-name: Documentation Issue
-about: Something in the docs is missing, wrong, or unclear
-title: "docs: <short description>"
-labels: ["documentation"]
-assignees: ""
+name: Documentation / Improvement
+about: A typo, unclear question, missing context, or platform-specific note
+title: "[DOCS] "
+labels: documentation
+assignees: ''
 ---
 
-## What's the Issue?
+## What needs improving?
 
-<!-- Is something missing, incorrect, or unclear? Where? -->
+Describe what is unclear, incorrect, or missing.
 
-**File / section affected:**
+## Where is it?
 
-## Suggested Improvement
+e.g. `exercises/grade-3/grade_3.py` — Exercise 3.8  
+e.g. `README.md` — Getting Started step 2  
+e.g. `resources/employees.csv` — missing column
 
-<!-- What should the documentation say or include? -->
+## Suggested fix
 
-## Additional Context
+What should it say or look like instead?
 
-<!-- Any links, references, or further detail. -->
+## Additional context
+
+OS-specific? Python version-specific? Any other notes.

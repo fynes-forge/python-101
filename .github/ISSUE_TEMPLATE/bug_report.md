@@ -1,42 +1,45 @@
 ---
 name: Bug Report
-about: Something is broken or behaving unexpectedly
-title: "fix: <short description of the bug>"
-labels: ["bug"]
-assignees: ""
+about: Broken exercise, incorrect code, wrong expected output, or a syntax error in the repo
+title: "[BUG] "
+labels: bug
+assignees: ''
 ---
 
-## Description
+## Which grade and exercise?
 
-<!-- A clear and concise description of the bug. -->
+e.g. Grade 6 — Exercise 6.10 (buggy calculate_average function)
 
-## Steps to Reproduce
+## What did you expect to happen?
 
-1. 
-2. 
-3. 
+Describe the correct behaviour or output you expected.
 
-## Expected Behaviour
+## What actually happened?
 
-<!-- What should have happened? -->
-
-## Actual Behaviour
-
-<!-- What actually happened? Include any error messages or stack traces. -->
+Paste the error or unexpected output:
 
 ```
-Paste error output here
+paste here
 ```
 
-## Environment
+## The code causing the issue
 
-| Field | Value |
-|---|---|
-| OS | |
-| Python version | |
-| Package version | |
-| Relevant dependencies | |
+```python
+# paste the relevant code here
+```
 
-## Additional Context
+## Your environment
 
-<!-- Screenshots, logs, related issues, or anything else relevant. -->
+- **OS:** (e.g. macOS 14, Windows 11, Ubuntu 22.04)
+- **Python version:** (run `python --version`)
+- **Package versions if relevant:** (run `pip show <package>`)
+
+## Steps to reproduce
+
+1. Clone the repo and activate the venv
+2. Run `python exercises/grade-X/grade_X.py`
+3. See error
+
+## Additional context
+
+Any other notes, screenshots, or context.

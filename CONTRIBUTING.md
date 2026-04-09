@@ -1,121 +1,91 @@
-# Contributing to Fynes Forge Projects
+# Contributing to Python 101
 
-Thank you for your interest in contributing. This guide covers everything you need to know to open a high-quality pull request.
+Thank you for helping improve this course! Contributions of all sizes are welcome.
 
 ---
 
-## Code of Conduct
+## Ways to Contribute
 
-Be respectful, constructive, and direct. Fynes Forge projects follow a simple standard: treat contributors the way you'd want to be treated on a professional engineering team.
+- 🐛 **Bug report** — broken exercise, incorrect code, wrong expected output
+- ✏️ **Wording fix** — unclear question, typo, misleading comment
+- 💡 **Exercise suggestion** — a good practice question for a grade
+- 🖥️ **OS / version note** — something that behaves differently on Windows, macOS, or Linux, or across Python versions
+- 📄 **Docs improvement** — README, tips, or setup clarifications
+
+---
+
+## Before You Start
+
+1. **Check existing issues** — your idea may already be logged.
+2. **One change per PR** — keeps reviews focused and fast.
+3. **Test your code** — run any Python you add before submitting.
 
 ---
 
 ## How to Contribute
 
-### Reporting a Bug
-
-1. Search [existing issues](../../issues) to avoid duplicates
-2. Open a new issue using the **Bug Report** template
-3. Include: what you expected, what happened, steps to reproduce, and your environment
-
-### Suggesting a Feature
-
-1. Open an issue using the **Feature Request** template
-2. Describe the problem you're solving, not just the solution
-3. Wait for a maintainer to approve the direction before opening a PR
-
-### Submitting a Pull Request
-
-1. Fork the repository and create a branch from `main`
-2. Name your branch descriptively: `fix/broken-pipeline-config` or `feat/add-dbt-support`
-3. Make your changes — keep commits small and focused
-4. Ensure all checks pass locally before pushing (see below)
-5. Open a PR using the provided template
-6. A maintainer will review within a reasonable timeframe
-
----
-
-## Branch Naming
-
-| Type | Pattern | Example |
-|---|---|---|
-| Feature | `feat/<description>` | `feat/add-snowflake-connector` |
-| Bug fix | `fix/<description>` | `fix/null-handling-in-transform` |
-| Documentation | `docs/<description>` | `docs/update-getting-started` |
-| Chore | `chore/<description>` | `chore/bump-dependencies` |
-| Release | `release/<version>` | `release/1.2.0` |
-
----
-
-## Commit Messages
-
-Follow [Conventional Commits](https://www.conventionalcommits.org/):
-
-```
-<type>(<scope>): <short description>
-
-[optional body]
-
-[optional footer]
-```
-
-**Types:** `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
-
-**Examples:**
-
-```
-feat(pipeline): add incremental load support for Snowflake
-fix(transform): handle null values in date columns
-docs(readme): update installation steps for Python 3.12
-chore(deps): bump ruff to 0.4.0
-```
-
----
-
-## Code Standards
-
-All contributions must pass the following checks before a PR can be merged:
+### 1. Fork and Clone
 
 ```bash
-ruff check .          # Linting
-ruff format .         # Formatting
-mypy src/             # Type checking
-pytest                # Tests
+git clone https://github.com/<your-username>/python-101.git
+cd python-101
 ```
 
-These run automatically in CI. A failing check blocks merge.
+### 2. Set Up the Environment
 
-**Key principles:**
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
 
-- Type-hint all function signatures
-- Write docstrings for public functions and classes
-- Keep functions small and single-purpose
-- Prefer explicit over clever — code is read far more than it is written
-- Tests are required for new features; a PR without tests will not be merged
+### 3. Create a Branch
+
+```bash
+git checkout -b fix/grade3-list-exercise
+git checkout -b feat/grade5-csv-challenge
+git checkout -b docs/add-windows-note-grade8
+```
+
+### 4. Make Your Changes
+
+- **Exercise files** live in `exercises/grade-X/grade_X.py`
+- **Sample data** lives in `resources/`
+- **CI workflow** lives in `.github/workflows/ci.yml`
+
+### 5. Commit and Push
+
+```bash
+git commit -m "fix: correct expected output in grade 3 dict exercise"
+git commit -m "feat: add challenge exercise to grade 4 lambdas"
+git commit -m "docs: clarify venv activation on Windows in grade 8"
+```
+
+### 6. Open a Pull Request
+
+Push your branch and open a PR on GitHub. Fill in the PR template.
 
 ---
 
-## Pull Request Standards
+## Exercise Contribution Guidelines
 
-- PRs should be small and focused — one logical change per PR
-- Reference the issue your PR closes: `Closes #42`
-- Fill in the PR template completely — empty sections will prompt a request for changes
-- Screenshots or output logs are appreciated for non-trivial changes
+Follow the existing comment style in exercise files:
 
----
+```python
+# Exercise X.Y
+# Plain English description of what the student needs to write.
+# Tip: (optional) a hint if the concept is likely to trip people up.
 
-## Versioning
+# YOUR CODE HERE
+```
 
-This project follows [Semantic Versioning](https://semver.org/):
-
-- `MAJOR` — breaking changes
-- `MINOR` — new backwards-compatible features
-- `PATCH` — bug fixes
-
-Changes are documented in [CHANGELOG.md](./CHANGELOG.md).
+- Questions must be solvable using only concepts taught up to that grade
+- Challenge exercises are welcome — mark them with `# (Challenge)` in the comment
+- Do not include answers in the exercise files
+- Keep each question focused on one concept
 
 ---
 
-## Licence
+## Code of Conduct
 
-By contributing, you agree that your contributions will be licensed under the same [MIT Licence](./LICENSE) as the project.
+Be constructive and kind. This course is for learners at all levels.
